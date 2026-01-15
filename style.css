@@ -1,0 +1,136 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+background-color: darkblue;
+}
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    /* padding: 20px 10px; */
+}
+nav ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    color: papayawhip;
+    display: inline-block;
+    padding: 20px 10px;
+}
+nav ul>li>a:hover{
+    color: aquamarine;
+    background-color: palevioletred;
+}
+header, nav, ul{
+    margin: 0;
+    padding: 0;
+}
+ul{
+    list-style: disc;
+    padding-left: 20px;
+    margin: 0;
+}
+h4{
+    font-weight: bold;
+    color: lightgreen;
+    font-size: larger;
+}
+.rate-stars{
+    color: gold;
+    font-size: 24px;
+}
+ol{
+    list-style: decimal;
+    padding-left: 20px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f4f6f8;
+    line-height: 1.6;
+}
+main{
+    padding: 20px;
+}
+section,article{
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+h1, h2{
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+img{
+    border-radius: 8px;
+    margin: 10px;
+}
+table{
+    width: 100px;
+    border-collapse: collapse;
+    margin-top: 10px;
+    
+    
+}
+h5{
+    font-size: larger;
+}
+th, td{
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+th{
+    background-color: #f0f0f0;
+}
+h2{
+    margin-bottom: 10px;
+}
+form{
+    max-width: 400px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+input, textarea, button{
+    padding: 10px;
+    margin-top: 5px;
+}
+button{
+    width: 100%;
+    margin-top: 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #2980b9;
+}
+h6{
+    font-weight: bold;
+    font-size: larger;
+}
+figure{
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+}
+footer{
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    text-align: center;
+}
+
